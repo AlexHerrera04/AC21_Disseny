@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemples SVG / mapa de bits</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 2rem;
+      background: #f5f5f5;
+    }
+    h1, h2 {
+      margin-bottom: 0.5rem;
+    }
+    .grid {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+    }
+    svg {
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      background: #eaeaea;
+    }
+    img.bitmap {
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      background: #fff;
+      max-width: 100%;
+      height: auto;
+    }
+    .comment {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Imatges vectorials (SVG) vs imatges de mapa de bits</h1>
+  <h2>Exemples en SVG (vectorials)</h2>
+  <div class="grid">
+
+    
+    <div class="card">
+      <h3>Casa (SVG)</h3>
+      <svg width="220" height="180" viewBox="0 0 220 180" xmlns="http://www.w3.org/2000/svg">
+        
+        <rect x="0" y="0" width="220" height="140" fill="#87CEEB" />
+       
+        <rect x="0" y="140" width="220" height="40" fill="#3CB371" />
+      
+        <circle cx="30" cy="30" r="18" fill="#FFD700" />
+     
+        <rect x="70" y="70" width="80" height="70" fill="#F4B39A" />
+      
+        <polygon points="60,70 110,30 160,70" fill="#8B4513" />
+     
+        <rect x="80" y="80" width="20" height="20" fill="#FFFFFF" />
+        <rect x="120" y="80" width="20" height="20" fill="#FFFFFF" />
+        
+        <rect x="105" y="100" width="20" height="40" fill="#8B4513" />
+        <circle cx="121" cy="120" r="2.5" fill="#FFD700" />
+      </svg>
+     
+    </div>
+
+
+    <div class="card">
+      <h3>Cotxe (SVG)</h3>
+      <svg width="220" height="180" viewBox="0 0 220 180" xmlns="http://www.w3.org/2000/svg">
+       
+        <rect x="0" y="0" width="220" height="180" fill="#E0E0E0" />
+       
+        <rect x="40" y="90" width="140" height="50" fill="#D32F2F" />
+        
+        <rect x="70" y="60" width="80" height="40" fill="#D32F2F" />
+        
+        <rect x="80" y="65" width="25" height="30" fill="#90CAF9" />
+        <rect x="115" y="65" width="25" height="30" fill="#90CAF9" />
+        
+        <circle cx="70" cy="145" r="15" fill="#212121" />
+        <circle cx="150" cy="145" r="15" fill="#212121" />
+       
+        <rect x="175" y="100" width="10" height="10" fill="#FFEB3B" />
+        <rect x="35" y="100" width="10" height="10" fill="#FFEB3B" />
+      </svg>
+      
+    </div>
+
+
+    <div class="card">
+      <h3>Robot (SVG)</h3>
+      <svg width="220" height="180" viewBox="0 0 220 180" xmlns="http://www.w3.org/2000/svg">
+       
+        <rect x="0" y="0" width="220" height="180" fill="#E0E0E0" />
+    
+        <rect x="70" y="20" width="80" height="50" fill="#B0BEC5" />
+      
+        <circle cx="90" cy="40" r="7" fill="#00E676" />
+        <circle cx="130" cy="40" r="7" fill="#00E676" />
+      
+        <line x1="110" y1="20" x2="110" y2="5" stroke="#B0BEC5" stroke-width="4" />
+        <circle cx="110" cy="2" r="4" fill="#F44336" />
+    
+        <rect x="70" y="80" width="80" height="70" fill="#B0BEC5" />
+     
+        <circle cx="110" cy="95" r="6" fill="#F44336" />
+        <circle cx="110" cy="115" r="6" fill="#4CAF50" />
+        <circle cx="110" cy="135" r="6" fill="#2196F3" />
+      
+        <rect x="40" y="90" width="30" height="10" fill="#B0BEC5" />
+        <rect x="150" y="90" width="30" height="10" fill="#B0BEC5" />
+      </svg>
+      
+    </div>
+
+  </div>
+
+  <h2>Exemples com a mapa de bits (captures PNG)</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Casa (PNG)</h3>
+      <img class="bitmap" src="captures/casa.png" alt="Casa en mapa de bits">
+    </div>
+    <div class="card">
+      <h3>Cotxe (PNG)</h3>
+      <img class="bitmap" src="captures/cotxe.png" alt="Cotxe en mapa de bits">
+    </div>
+    <div class="card">
+      <h3>Robot (PNG)</h3>
+      <img class="bitmap" src="captures/robot.png" alt="Robot en mapa de bits">
+    </div>
+  </div>
+
+  <h2>Diferències entre imatges vectorials (SVG) i imatges de mapa de bits</h2>
+  <ul>
+    <li>
+      <strong>Escalabilitat:</strong>  
+      Les imatges SVG es poden ampliar o reduir sense perdre qualitat, perquè es basen en fórmules
+      i coordenades. En canvi, les imatges de mapa de bits (PNG, JPEG, etc.) es basen en píxels:
+      si fas molt zoom, veuràs la imatge pixelada.
+    </li>
+    <li>
+      <strong>Edició:</strong>  
+      Un SVG es pot editar directament amb codi (HTML/XML) o amb CSS/JavaScript: canviar colors,
+      formes, animar elements, etc. Una imatge de mapa de bits requereix un editor gràfic i no
+      permet manipular elements individuals tan fàcilment.
+    </li>
+    <li>
+      <strong>Pes i eficiència:</strong>  
+      Per gràfics simples (icones, logotips, dibuixos geomètrics), els SVG acostumen a ocupar menys
+      espai que un PNG equivalent. Per fotografies o imatges molt complexes, els formats de mapa de
+      bits són més adequats.
+    </li>
+    <li>
+      <strong>Qualitat en pantalles d’alta densitat:</strong>  
+      En pantalles Retina o d’alta densitat de píxels, els SVG es veuen sempre nítids. Les imatges
+      de mapa de bits poden quedar borroses si no tenen prou resolució.
+    </li>
+    <li>
+      <strong>Ús en web:</strong>  
+      Els SVG es poden incrustar inline amb l’etiqueta <code>&lt;svg&gt;</code>, o bé com a fitxer extern
+      amb <code>&lt;img&gt;</code>, <code>&lt;object&gt;</code> o <code>&lt;embed&gt;</code>. Les imatges de mapa de bits
+      s’inclouen habitualment amb <code>&lt;img src="..."&gt;</code>.
+    </li>
+  </ul>
+
+  <p class="comment">
+    En resum: els SVG són ideals per a gràfics simples, icones i il·lustracions que necessiten ser escalables
+    i fàcilment editables. Les imatges de mapa de bits són més adequades per a fotografies i contingut
+    amb molts detalls i textures.
+  </p>
+
+</body>
+</html>
